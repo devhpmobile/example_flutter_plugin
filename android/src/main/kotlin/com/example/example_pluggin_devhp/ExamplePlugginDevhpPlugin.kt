@@ -21,7 +21,7 @@ class ExamplePlugginDevhpPlugin: FlutterPlugin, MethodCallHandler {
 
   override fun onMethodCall(call: MethodCall, result: Result) {
     if (call.method == "getPlatformVersion") {
-      result.success("Android ${android.os.Build.VERSION.RELEASE}")
+      result.success("Android ${android.os.Build.VERSION.RELEASE} test upgrade v2")
     } else {
       result.notImplemented()
     }

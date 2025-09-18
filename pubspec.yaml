@@ -1,7 +1,7 @@
 name: example_pluggin_devhp
 description: "A Flutter plugin to integrate with DevHP's native SDK, providing simple data retrieval from Android and iOS platforms."
-version: 0.0.1
-homepage: "https://github.com/testmobiledevhp/example_pluggin_devhp"
+version: 0.0.2
+homepage: "https://github.com/devhpmobile/example_flutter_plugin"
 
 environment:
   sdk: ^3.7.2
